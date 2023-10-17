@@ -1,5 +1,5 @@
 Are you yearning for the ultimate escape from the hustle and bustle of everyday life? Dreaming of a serene sanctuary surrounded by the soothing embrace of the ocean? If so, you're not alone. Private islands have long held a unique allure, beckoning those seeking the pinnacle of exclusivity and luxury. If you're considering joining the ranks of island enthusiasts or already have your own slice of paradise to offer, you've come to the right place – [Private islands for sale](https://findislands.com/).
-
+![findislands](https://findislands.com/wp-content/uploads/about-findislands.jpeg)
 ## Private Islands for Sale – Your Premier Destination
 
 Find Islands is the premier independent directory for private islands worldwide. Our mission is simple yet ambitious: to modernize the luxury private island market, making it more accessible and convenient for both buyers and owners. We've initiated this project to bring together island owners, prospective buyers, and tenants, creating a user-friendly business space where owners or agents can effortlessly sell or lease private islands.
